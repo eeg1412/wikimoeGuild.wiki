@@ -1,6 +1,6 @@
 | 名称 | 描述 | 默认值 |
 | ---- | ---- | ---- |
-| DB_HOST | mongodb地址 | //localhost:27017/mevntest |
+| DB_HOST | mongodb地址 | mongodb://localhost:27017/mevntest |
 | JSON_LIMT | JSON限制大小 | 1mb |
 | URLENCODED_LIMT | URL编码限制大小 | 1mb |
 | JWT_SECRET_KEY | JWT密钥 | test |
